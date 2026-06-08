@@ -1,0 +1,73 @@
+{
+  "assets": [
+    {
+      "asset_id": "bg_tea_stall_rain",
+      "file_path": "assets/generated/bg-tea-stall-rain-candidate-v1.png",
+      "story_scene_id": "tea_stall",
+      "story_ids": [
+        "tea_stall"
+      ],
+      "status": "candidate"
+    },
+    {
+      "asset_id": "bg_repair_stall_rain",
+      "file_path": "assets/generated/bg-repair-stall-rain-candidate-v1.png",
+      "story_scene_id": "repair_stall",
+      "story_ids": [
+        "repair_stall"
+      ],
+      "status": "candidate"
+    },
+    {
+      "asset_id": "bg_flower_stall_rain",
+      "file_path": "assets/generated/bg-flower-stall-rain-candidate-v1.png",
+      "story_scene_id": "flower_stall",
+      "story_ids": [
+        "flower_stall"
+      ],
+      "status": "candidate"
+    },
+    {
+      "asset_id": "bg_market_gate_rain",
+      "file_path": "assets/generated/bg-market-gate-rain-candidate-v2.png",
+      "story_scene_id": "gate",
+      "story_ids": [
+        "gate"
+      ],
+      "status": "candidate"
+    },
+    {
+      "asset_id": "portrait_qiao_neutral",
+      "file_path": "assets/generated/portrait-qiao-neutral-candidate-v1.png",
+      "story_character_id": "qiao",
+      "story_ids": [
+        "qiao",
+        "tea_stall",
+        "portrait_qiao_neutral"
+      ],
+      "status": "candidate"
+    },
+    {
+      "asset_id": "portrait_rui_guarded",
+      "file_path": "assets/generated/portrait-rui-guarded-candidate-v1.png",
+      "story_character_id": "rui",
+      "story_ids": [
+        "rui",
+        "repair_stall",
+        "portrait_rui_guarded"
+      ],
+      "status": "candidate"
+    },
+    {
+      "asset_id": "portrait_miao_quiet",
+      "file_path": "assets/generated/portrait-miao-quiet-candidate-v1.png",
+      "story_character_id": "miao",
+      "story_ids": [
+        "miao",
+        "flower_stall",
+        "portrait_miao_quiet"
+      ],
+      "status": "candidate"
+    }
+  ]
+}

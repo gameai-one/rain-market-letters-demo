@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rain Market Letters</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1 1'%3E%3C/svg%3E"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app-shell" data-testid="app-shell">
+      <div id="title-screen" class="title-screen">
+        <div class="title-card">
+          <p class="title-kicker">Rain Market Letters</p>
+          <h1>Chapter One</h1>
+          <p class="title-copy">
+            Return to the rain market, compare what each stall can prove, and
+            decide what version of the missing evening survives the night.
+          </p>
+          <button id="start-button" class="title-button" type="button">Start</button>
+        </div>
+      </div>
+
+      <main class="story-stage" data-testid="story-stage">
+        <div id="stage-backdrop" class="stage-backdrop" aria-hidden="true"></div>
+        <div class="stage-rain" aria-hidden="true"></div>
+        <div class="stage-vignette" aria-hidden="true"></div>
+
+        <header class="hud-bar">
+          <div class="scene-meta">
+            <p id="scene-kicker" class="scene-kicker" data-testid="scene-kicker"></p>
+            <h2 id="scene-title" data-testid="scene-title"></h2>
+          </div>
+
+          <div class="hud-actions">
+            <p class="route-pill">
+              <span>Route</span>
+              <strong id="route-label" data-testid="route-label"></strong>
+            </p>
+            <button id="record-toggle" class="utility-button" type="button">
+              Courier Record
+            </button>
+            <button
+              id="debug-toggle"
+              class="utility-button utility-button--ghost"
+              type="button"
+              data-testid="debug-toggle"
+            >
+              Dev
+            </button>
+          </div>
+        </header>
+
+        <section class="portrait-band">
+          <aside class="portrait-wrap">
+            <div
+              id="portrait-frame"
+              class="portrait-frame"
+              data-testid="portrait-frame"
+              data-portrait-state="no_portrait_for_scene"
+            >
+              <img
+                id="portrait-image"
+                class="portrait-image"
+                data-testid="portrait-image"
+                alt=""
+                hidden
+              />
+            </div>
+            <p id="portrait-status" class="portrait-status" data-testid="portrait-status"></p>
+          </aside>
+        </section>
+
+        <section class="dialogue-dock">
+          <div class="dialogue-box">
+            <div class="nameplate">
+              <span id="speaker-name" class="speaker-name"></span>
+            </div>
+            <p id="scene-text" class="scene-text" data-testid="scene-text"></p>
+            <p id="scene-variant" class="scene-variant"></p>
+            <div class="dialogue-footer">
+              <span class="advance-cue" aria-hidden="true"></span>
+            </div>
+          </div>
+
+          <div class="command-dock">
+            <section class="command-panel">
+              <h3>Examine</h3>
+              <div id="inspect-actions" class="command-list"></div>
+            </section>
+
+            <section class="command-panel">
+              <h3>Move</h3>
+              <div id="scene-tabs" class="command-list"></div>
+            </section>
+
+            <section class="command-panel">
+              <h3>Talk</h3>
+              <div id="talk-actions" class="command-list"></div>
+            </section>
+
+            <section id="decide-panel" class="command-panel command-panel--decide">
+              <h3>Decide</h3>
+              <p id="choice-hint" class="choice-hint" data-testid="choice-hint"></p>
+              <div id="choice-actions" class="command-list" data-testid="choice-actions"></div>
+            </section>
+          </div>
+        </section>
+
+        <section id="ending-card" class="ending-card hidden" data-testid="ending-card">
+          <p class="ending-label">Ending</p>
+          <h3 id="ending-title" data-testid="ending-title"></h3>
+          <p id="ending-text" data-testid="ending-text"></p>
+        </section>
+
+        <aside id="record-overlay" class="record-overlay hidden">
+          <div class="record-card">
+            <div class="record-header">
+              <div>
+                <p class="record-kicker">Courier Record</p>
+                <h3>Collected clues</h3>
+              </div>
+              <button id="record-close" class="utility-button utility-button--ghost" type="button">
+                Close
+              </button>
+            </div>
+            <div id="record-list" class="record-list"></div>
+            <section class="record-trail">
+              <h4>Visited scenes</h4>
+              <ul id="visited-list" data-testid="visited-list"></ul>
+            </section>
+          </div>
+        </aside>
+
+        <aside id="dev-drawer" class="dev-drawer hidden">
+          <div class="dev-card">
+            <h3>Debug surface</h3>
+            <section class="dev-block">
+              <h4>Flags</h4>
+              <ul id="flags-list" data-testid="flags-list"></ul>
+            </section>
+            <section class="dev-block">
+              <h4>Clues</h4>
+              <ul id="clues-list" data-testid="clues-list"></ul>
+            </section>
+            <section class="dev-block">
+              <h4>Events</h4>
+              <pre id="events-log" data-testid="events-log"></pre>
+            </section>
+            <section class="dev-block">
+              <h4>Hooks</h4>
+              <pre id="hooks-log"></pre>
+            </section>
+          </div>
+        </aside>
+      </main>
+    </div>
+
+    <script src="./app.js?v=public-paths"></script>
+  </body>
+</html>
